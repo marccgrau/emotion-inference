@@ -57,17 +57,17 @@ before running the service.
 
 Environment variables tweak runtime behaviour. All are optional:
 
-| Variable | Description |
-|----------|-------------|
-| `EAA_HF_USER` | Hugging Face user/org that owns the adapters (default `marccgrau`). |
-| `EAA_REPO_SEM`, `EAA_REPO_AC`, `EAA_REPO_LLM`, `EAA_REPO_FUSION` | Override adapter repo IDs. |
-| `EAA_LAZY_LOAD` | Set to `1` to defer model loading until first request. |
-| `EAA_WINDOW_SEC`, `EAA_HOP_SEC`, `EAA_EMA_ALPHA` | Streaming window/hop (seconds) and EMA smoothing factor. |
-| `EAA_BLOCK_SECONDS` | Microphone block size fed to PortAudio. |
-| `EAA_HISTORY` | Number of past streaming predictions to retain. |
-| `EAA_MIC_DEVICE` | Integer id of the input device; leave unset for system default. |
-| `EAA_INPUT_SR` | Force microphone input sample rate (defaults to device default). |
-| `EAA_LOG_LEVEL` | Python logging level (e.g. `DEBUG`). |
+| Variable                                                         | Description                                                         |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------- |
+| `EAA_HF_USER`                                                    | Hugging Face user/org that owns the adapters (default `marccgrau`). |
+| `EAA_REPO_SEM`, `EAA_REPO_AC`, `EAA_REPO_LLM`, `EAA_REPO_FUSION` | Override adapter repo IDs.                                          |
+| `EAA_LAZY_LOAD`                                                  | Set to `1` to defer model loading until first request.              |
+| `EAA_WINDOW_SEC`, `EAA_HOP_SEC`, `EAA_EMA_ALPHA`                 | Streaming window/hop (seconds) and EMA smoothing factor.            |
+| `EAA_BLOCK_SECONDS`                                              | Microphone block size fed to PortAudio.                             |
+| `EAA_HISTORY`                                                    | Number of past streaming predictions to retain.                     |
+| `EAA_MIC_DEVICE`                                                 | Integer id of the input device; leave unset for system default.     |
+| `EAA_INPUT_SR`                                                   | Force microphone input sample rate (defaults to device default).    |
+| `EAA_LOG_LEVEL`                                                  | Python logging level (e.g. `DEBUG`).                                |
 
 ## Running the Service
 
@@ -122,7 +122,7 @@ curl -X POST \
 Response:
 
 ```json
-{"score": 5.72, "duration": 12.8}
+{ "score": 5.72, "duration": 12.8 }
 ```
 
 If the audio exceeds 20 seconds, is empty, or cannot be decoded you will get a
@@ -151,4 +151,4 @@ If the audio exceeds 20 seconds, is empty, or cannot be decoded you will get a
 
 ## License
 
-Choose a license before publishing (currently unspecified).
+MIT-License
